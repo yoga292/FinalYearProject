@@ -1,0 +1,56 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - bot_challenge
+  - ask_criminal_law
+  - ask_family_law
+  - ask_ipc_section
+  - ask_punishment
+  - ask_document
+  - ask_law_topic
+  - ask_procedure
+  - ask_definition
+  - ask_legal_question
+  - ask_question
+  - nlu_fallback
+
+entities:
+  - term
+
+slots:
+  term:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: term
+
+responses:
+  utter_greet:
+    - text: "Hello! 👋 I am your Indian Legal Assistant. How can I help you today?"
+
+  utter_goodbye:
+    - text: "Goodbye! Feel free to return if you have more legal questions."
+
+  utter_iamabot:
+    - text: "I am an AI assistant specializing in Indian law."
+
+  utter_affirm:
+    - text: "Great, I'm glad I could help!"
+
+  utter_deny:
+    - text: "I understand. Let me know if there is anything else I can do for you."
+
+  utter_default:
+    - text: "I'm sorry, I'm having trouble understanding that. Let me look into it..."
+
+actions:
+  - action_answer_question
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

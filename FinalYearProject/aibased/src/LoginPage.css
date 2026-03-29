@@ -1,0 +1,113 @@
+/* General Layout */
+.container {
+  display: flex;
+  height: 100vh;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Left side */
+.left {
+  flex: 1;
+  background: #a44ebd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustration {
+  width: 80%;
+  max-width: 400px;
+}
+
+/* Right side */
+.right {
+  flex: 1;
+  background: #fdf6ff;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+
+.login-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #f2e6f5;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.options a {
+  color: #7a1fa2;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.signin-btn {
+  background: #7a1fa2;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 2px solid #7a1fa2;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.google-btn img {
+  width: 20px;
+}
+
+.signup-text {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup-text a {
+  color: #7a1fa2;
+  font-weight: bold;
+  text-decoration: none;
+}

@@ -1,0 +1,59 @@
+[
+    {
+        "question": "What is the role of the President in India?",
+        "answer": "The President is the constitutional head of the State and acts according to the provisions of the Constitution."
+    },
+    {
+        "question": "How is the Prime Minister appointed in India?",
+        "answer": "The Prime Minister is appointed by the President, usually the leader of the majority party in the Lok Sabha."
+    },
+    {
+        "question": "What are the fundamental duties of citizens under the Constitution?",
+        "answer": "Fundamental Duties are moral obligations of citizens to respect the Constitution, national symbols, and unity of India."
+    },
+    {
+        "question": "Who can amend the Constitution of India?",
+        "answer": "The Parliament of India can amend the Constitution as per the procedure laid down in Article 368."
+    },
+    {
+        "question": "What powers does the Supreme Court of India have?",
+        "answer": "The Supreme Court has judicial review powers, interprets the Constitution, and protects Fundamental Rights."
+    },
+    {
+        "question": "What are Fundamental Rights?",
+        "answer": "Fundamental Rights are basic human rights guaranteed to all citizens under Part III of the Constitution."
+    },
+    {
+        "question": "What is judicial review?",
+        "answer": "Judicial review is the power of courts to examine the constitutionality of laws and government actions."
+    },
+    {
+        "question": "Who is the head of the Indian State?",
+        "answer": "The President of India is the head of the Indian State."
+    },
+    {
+        "question": "What is the role of the Election Commission?",
+        "answer": "The Election Commission conducts free and fair elections in India."
+    },
+    {
+    "question": "What is the Preamble of the Indian Constitution?",
+    "answer": "The Preamble describes India as a sovereign, socialist, secular, democratic republic and outlines its objectives."
+},
+{
+    "question": "What is federalism in India?",
+    "answer": "Federalism means division of powers between the Union and the States."
+},
+{
+    "question": "What is the role of the Prime Minister?",
+    "answer": "The Prime Minister is the head of the government and leads the Council of Ministers."
+},
+{
+    "question": "What is Article 21 of the Constitution?",
+    "answer": "Article 21 guarantees the right to life and personal liberty."
+},
+{
+    "question": "What is the separation of powers?",
+    "answer": "Separation of powers divides authority among the legislature, executive, and judiciary."
+}
+
+]

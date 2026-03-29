@@ -1,0 +1,13 @@
+{
+  "FIR": {
+    "full_form": "First Information Report",
+    "definition": "A written document prepared by police when they receive information about a cognizable offence."
+  },
+  "BAIL": {
+    "definition": "The temporary release of an accused person awaiting trial, sometimes with conditions."
+  },
+  "IPC": {
+    "full_form": "Indian Penal Code",
+    "definition": "The main criminal code of India covering all substantive aspects of criminal law."
+  }
+}

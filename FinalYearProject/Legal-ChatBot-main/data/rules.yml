@@ -1,0 +1,67 @@
+version: "3.1"
+
+rules:
+
+  - rule: Say hello when greeted
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: Say goodbye when the user says goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Affirm the user when they confirm
+    steps:
+      - intent: affirm
+      - action: utter_affirm
+
+  - rule: Deny when the user declines
+    steps:
+      - intent: deny
+      - action: utter_deny
+
+  - rule: Respond to bot challenges
+    steps:
+      - intent: bot_challenge
+      - action: utter_iamabot
+
+  # --- LEGAL LOGIC STARTS HERE ---
+
+  - rule: Handle criminal law queries
+    steps:
+      - intent: ask_criminal_law
+      - action: action_answer_question
+
+  - rule: Handle family law queries
+    steps:
+      - intent: ask_family_law
+      - action: action_answer_question
+
+  - rule: Handle IPC section queries
+    steps:
+      - intent: ask_ipc_section
+      - action: action_answer_question
+
+  - rule: Handle definition or term queries
+    steps:
+      - intent: ask_definition
+      - action: action_answer_question
+
+  - rule: Handle general legal questions
+    steps:
+      - intent: ask_legal_question
+      - action: action_answer_question
+
+  - rule: Handle generic question intent
+    steps:
+      - intent: ask_question
+      - action: action_answer_question
+
+  # --- FALLBACK LOGIC ---
+  # If Rasa is confused, send the message to Gemini anyway
+  - rule: Handle unknown questions with Gemini
+    steps:
+      - intent: nlu_fallback
+      - action: action_answer_question

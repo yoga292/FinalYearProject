@@ -1,0 +1,25 @@
+version: "3.1"
+
+nlu:
+- intent: ask_question
+  examples: |
+    - What is the role of the President in India?
+    - How is the Prime Minister appointed in India?
+    - What are the fundamental duties of citizens under the Constitution?
+    - Who can amend the Constitution of India?
+    - What powers does the Supreme Court of India have?
+    - What is the procedure for filing an FIR?
+    - What is the procedure for passing a constitutional amendment?
+    - How are the State Legislatures constituted?
+    - What are the provisions for emergency in India?
+    - How does the Parliament exercise control over State legislatures?
+    - What is the process for impeachment of the President?
+    - How is the Vice-President of India elected?
+    - What are the qualifications to become a Member of Parliament?
+    - Who has the authority to declare a state of emergency?
+    - What is the procedure to remove a judge of the Supreme Court?
+    - How is a new State formed under the Constitution?
+    - What rights are guaranteed under the Fundamental Rights?
+    - What is the role of the Election Commission in India?
+    - How is the budget presented in Parliament?
+    - What is judicial review in India?

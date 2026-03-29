@@ -1,0 +1,286 @@
+[
+  {
+    "term": "plaintiff",
+    "definition": "The person who brings a case to court. Think of them as the one who says, 'I have been wronged and I want the court to fix it.'"
+  },
+  {
+    "term": "defendant",
+    "definition": "The person being sued or accused in a court of law. If someone takes you to court, you are the defendant."
+  },
+  {
+    "term": "tort",
+    "definition": "A wrongful act that causes harm to another person, leading to legal liability. Example: If you accidentally break someone’s window, that could be a tort."
+  },
+  {
+    "term": "contract",
+    "definition": "A legally binding agreement between two or more people. Example: If you agree to paint someone’s house for money, and they agree to pay you, that’s a contract."
+  },
+  {
+    "term": "affidavit",
+    "definition": "A written statement that you swear is true, usually signed in front of a legal authority such as a notary."
+  },
+  {
+    "term": "bail",
+    "definition": "Money or property given to a court to ensure that someone who has been arrested returns for their trial. If they show up, the bail is returned."
+  },
+  {
+    "term": "subpoena",
+    "definition": "A legal order that requires someone to go to court or provide documents. Ignoring it can result in penalties."
+  },
+  {
+    "term": "probation",
+    "definition": "A punishment where instead of going to jail, a person is allowed to stay in the community under certain rules, like checking in with an officer."
+  },
+  {
+    "term": "statute",
+    "definition": "A written law created by a government’s legislature, like Congress or Parliament."
+  },
+  {
+    "term": "jurisdiction",
+    "definition": "The authority of a court to hear and decide a case. For example, traffic courts handle driving offenses, while family courts handle divorces."
+  },
+  {
+    "term": "arbitration",
+    "definition": "A way to settle disputes without going to court. Instead, a neutral person (the arbitrator) listens to both sides and makes a decision."
+  },
+  {
+    "term": "precedent",
+    "definition": "A past decision by a court that future courts use as a guide in similar cases. It helps keep decisions consistent."
+  },
+  {
+    "term": "negligence",
+    "definition": "Failing to be careful, which causes harm to someone else. Example: Not fixing a broken step and someone falls."
+  },
+  {
+    "term": "appeal",
+    "definition": "When someone asks a higher court to review and possibly change the decision made by a lower court."
+  },
+  {
+    "term": "indictment",
+    "definition": "A formal written charge by a grand jury stating that there is enough evidence to put someone on trial for a crime."
+  },
+  {
+    "term": "hearsay",
+    "definition": "Information a witness heard from someone else, rather than something they personally saw or experienced. Usually not allowed in court because it may be unreliable."
+  },
+  {
+    "term": "testament",
+    "definition": "Another word for 'will' — a document explaining how someone’s property should be given away after they die."
+  },
+  {
+    "term": "FIR",
+    "definition": "First Information Report – the written document prepared by the police when they receive information about a cognizable offence."
+  },
+  {
+    "term": "Cognizable offence",
+    "definition": "A crime where the police can register a case, investigate, and arrest without needing prior permission from a court. Example: murder, theft."
+  },
+  {
+    "term": "Non-cognizable offence",
+    "definition": "A crime where the police cannot register a case or arrest without the order of a magistrate. Example: public nuisance."
+  },
+  {
+    "term": "Bailable offence",
+    "definition": "An offence where bail is a right and must be granted by the police or magistrate. Example: minor theft."
+  },
+  {
+    "term": "Non-bailable offence",
+    "definition": "A serious crime where bail is not automatically a right and can only be granted by the court. Example: murder, rape."
+  },
+  {
+    "term": "Public Interest Litigation (PIL)",
+    "definition": "A legal action started in court by an individual or group to protect public interest or rights, even if they are not personally affected."
+  },
+  {
+    "term": "Writ",
+    "definition": "A formal order issued by the Supreme Court or High Court to protect fundamental rights. Examples include habeas corpus and mandamus."
+  },
+  {
+    "term": "Habeas corpus",
+    "definition": "A writ used to order the release of a person who is unlawfully detained."
+  },
+  {
+    "term": "Mandamus",
+    "definition": "A writ directing a government authority or official to perform their legal duty."
+  },
+  {
+    "term": "Certiorari",
+    "definition": "A writ used by a higher court to review and quash an order passed by a lower court."
+  },
+  {
+    "term": "Prohibition",
+    "definition": "A writ issued by a higher court stopping a lower court or authority from continuing proceedings it has no power to handle."
+  },
+  {
+    "term": "Quo warranto",
+    "definition": "A writ questioning the legality of a person holding a public office."
+  },
+  {
+    "term": "Fundamental Rights",
+    "definition": "Basic rights guaranteed by the Indian Constitution to every citizen, such as the right to equality and freedom of speech."
+  },
+  {
+    "term": "Directive Principles",
+    "definition": "Guidelines for the government to follow when making laws, like providing free education or promoting equality."
+  },
+  {
+    "term": "Fundamental Duties",
+    "definition": "Moral obligations listed in the Constitution for every citizen, like respecting the national flag and protecting public property."
+  },
+  {
+    "term": "Article 370",
+    "definition": "A special provision (now revoked in 2019) that gave Jammu and Kashmir special status within India."
+  },
+  {
+    "term": "Amicus curiae",
+    "definition": "A person, often a lawyer, appointed by the court to help it by giving advice in a case."
+  },
+  {
+    "term": "Lok Adalat",
+    "definition": "A people’s court for quick and inexpensive settlement of disputes, often without lengthy trials."
+  },
+  {
+    "term": "Tribunal",
+    "definition": "A special body set up to deal with specific disputes, like tax tribunals or consumer dispute tribunals."
+  },
+  {
+    "term": "IPC",
+    "definition": "Indian Penal Code – the main criminal law of India that defines crimes and punishments."
+  },
+  {
+    "term": "CrPC",
+    "definition": "Code of Criminal Procedure – the law that explains how criminal cases are to be investigated and tried in court."
+  },
+  {
+    "term": "CPC",
+    "definition": "Code of Civil Procedure – the law that sets the process for civil cases in India."
+  },
+  {
+    "term": "Evidence Act",
+    "definition": "The Indian Evidence Act – the law that lays down the rules of proof and admissibility of evidence in courts."
+  },
+  {
+    "term": "Sessions Court",
+    "definition": "A district-level court that deals with serious criminal cases like murder, rape, and robbery."
+  },
+  {
+    "term": "Magistrate",
+    "definition": "A judicial officer who handles minor criminal cases, grants bail, and conducts preliminary inquiries."
+  },
+  {
+    "term": "High Court",
+    "definition": "The highest court in a state that hears appeals, writs, and other cases."
+  },
+  {
+    "term": "Supreme Court",
+    "definition": "The highest court in India, also called the Apex Court, which is the final authority in interpreting the Constitution and laws."
+  },
+  {
+    "term": "Judicial review",
+    "definition": "The power of courts to check whether laws or government actions follow the Constitution."
+  },
+  {
+    "term": "Contempt of Court",
+    "definition": "Any act that disrespects the authority of the court or obstructs justice, like refusing to follow its orders."
+  },
+  {
+    "term": "Acquittal",
+    "definition": "A legal judgment that a person is not guilty of the crime they were charged with."
+  },
+  {
+    "term": "Conviction",
+    "definition": "A legal judgment that a person is guilty of committing a crime."
+  },
+  {
+    "term": "Summons",
+    "definition": "A court order requiring someone to appear before the court, usually in civil cases."
+  },
+  {
+    "term": "Warrant",
+    "definition": "A written order issued by a court allowing the police to arrest someone or search a place."
+  },
+  {
+    "term": "Charge sheet",
+    "definition": "The document filed by the police after completing investigation, listing the evidence and charges against the accused."
+  },
+  {
+    "term": "Remand",
+    "definition": "When a court sends an accused person back to custody (police or judicial) during investigation or trial."
+  },
+  {
+    "term": "Anticipatory bail",
+    "definition": "A bail granted in advance, to protect someone from being arrested for a non-bailable offence."
+  },
+  {
+    "term": "Custody",
+    "definition": "Keeping an accused person in police or judicial lock-up until trial or bail."
+  },
+  {
+    "term": "Charge",
+    "definition": "A formal statement in court accusing someone of committing a crime."
+  },
+  {
+    "term": "Deposition",
+    "definition": "The sworn statement of a witness recorded for use in a trial."
+  },
+  {
+    "term": "Cross-examination",
+    "definition": "Questioning a witness by the lawyer of the opposite party to test the truth of their testimony."
+  },
+  {
+    "term": "Adjournment",
+    "definition": "When the court postpones a hearing or trial to another date."
+  },
+  {
+    "term": "Stay order",
+    "definition": "A court order that temporarily stops legal proceedings or actions."
+  },
+  {
+    "term": "Injunction",
+    "definition": "A court order requiring a person to do or stop doing a particular act."
+  },
+  {
+    "term": "Ultra vires",
+    "definition": "When an act or law is beyond the powers given by the Constitution or statute."
+  },
+  {
+    "term": "Natural justice",
+    "definition": "The basic principles of fairness in legal proceedings, like the right to be heard and an unbiased judge."
+  },
+  {
+    "term": "Minor",
+    "definition": "A person under the age of 18, who is not legally considered an adult."
+  },
+  {
+    "term": "Guardian",
+    "definition": "A person legally responsible for the care of a minor or someone unable to manage their affairs."
+  },
+  {
+    "term": "Succession",
+    "definition": "The process of inheriting property after the death of its owner."
+  },
+  {
+    "term": "Adoption",
+    "definition": "A legal process by which a person becomes the parent of a child who is not biologically theirs."
+  },
+  {
+    "term": "Dowry",
+    "definition": "Property or money given by the bride’s family to the groom’s family, which is prohibited under Indian law."
+  },
+  {
+    "term": "Domestic violence",
+    "definition": "Any physical, emotional, or economic abuse within a household, usually addressed under the Domestic Violence Act."
+  },
+  {
+    "term": "RTI",
+    "definition": "Right to Information – a law that gives citizens the right to request information from government authorities."
+  },
+  {
+    "term": "Oath",
+    "definition": "A solemn promise to tell the truth or to carry out duties faithfully, often made in court."
+  },
+  {
+    "term": "Perjury",
+    "definition": "Lying under oath in court, which is a punishable offence."
+  }
+]

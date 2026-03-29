@@ -1,0 +1,78 @@
+version: "3.1"
+
+stories:
+
+- story: Greeting
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- story: Goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- story: Affirm
+  steps:
+    - intent: affirm
+    - action: utter_affirm
+
+- story: Deny
+  steps:
+    - intent: deny
+    - action: utter_deny
+
+- story: Bot Challenge
+  steps:
+    - intent: bot_challenge
+    - action: utter_iamabot
+
+- story: IPC Section Query
+  steps:
+    - intent: ask_ipc_section
+    - action: action_answer_question
+
+- story: Law Topic
+  steps:
+    - intent: ask_law_topic
+    - action: action_answer_question
+
+- story: Procedure Explanation
+  steps:
+    - intent: ask_procedure
+    - action: action_answer_question
+
+- story: Punishment Discussion
+  steps:
+    - intent: ask_punishment
+    - action: action_answer_question
+
+- story: Document Assistance
+  steps:
+    - intent: ask_document
+    - action: action_answer_question
+
+- story: Criminal Law
+  steps:
+    - intent: ask_criminal_law
+    - action: action_answer_question
+
+- story: Family Law
+  steps:
+    - intent: ask_family_law
+    - action: action_answer_question
+
+- story: Layman Term Definition
+  steps:
+    - intent: ask_definition
+    - action: action_answer_question
+
+- story: Unknown Legal Question
+  steps:
+    - intent: ask_legal_question
+    - action: action_answer_question
+
+- story: Fallback / General Question
+  steps:
+    - intent: ask_question
+    - action: action_answer_question

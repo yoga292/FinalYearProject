@@ -1,0 +1,126 @@
+/* DictionaryPage.css */
+.dictionary-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.dictionary-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px;
+  border-radius: 20px;
+  width: 500px;
+  max-width: 90vw;
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dictionary-container h2 {
+  margin-bottom: 25px;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  color: #2c3e50;
+  text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  font-weight: 600;
+}
+
+.search-box {
+  display: flex;
+  margin-bottom: 25px;
+  gap: 12px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 14px;
+  font-size: 16px;
+  border: 2px solid #e8e8e8;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: white;
+  color: #333;
+}
+
+.search-box input:focus {
+  border-color: #667eea;
+  box-shadow: 0px 0px 15px rgba(102, 126, 234, 0.3);
+  transform: translateY(-2px);
+}
+
+.search-btn {
+  padding: 14px 24px;
+  background: linear-gradient(135deg, #56ab2f, #a8e6cf);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 15px rgba(86, 171, 47, 0.3);
+}
+
+.search-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 8px 20px rgba(86, 171, 47, 0.5);
+  background: linear-gradient(135deg, #66bb3a, #b8f6df);
+}
+
+.search-btn:active {
+  transform: translateY(-1px);
+}
+
+.definition-display {
+  margin-bottom: 25px;
+}
+
+.definition-display textarea {
+  width: 100%;
+  height: 120px;
+  padding: 18px;
+  resize: none;
+  border: 2px solid #e8e8e8;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.6;
+  background: #fafafa;
+  color: #2c3e50;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.definition-display textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0px 0px 15px rgba(102, 126, 234, 0.2);
+  background: white;
+}
+
+.close-btn {
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.close-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 8px 20px rgba(255, 107, 107, 0.5);
+  background: linear-gradient(135deg, #ff7b7b, #ff9e9e);
+}
+
+.close-btn:active {
+  transform: translateY(-1px);
+}

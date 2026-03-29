@@ -1,0 +1,7 @@
+# This file tells Rasa where to find the server that runs your Python code (Gemini logic).
+
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+
+# You can keep the tracker_store and event_broker commented out 
+# unless you are using a database like Redis or MongoDB.

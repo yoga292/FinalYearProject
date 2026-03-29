@@ -1,0 +1,55 @@
+[
+    {
+        "question": "What is the punishment for theft under IPC?",
+        "answer": "The punishment for theft is imprisonment up to 3 years, or fine, or both under Sections 378 and 379."
+    },
+    {
+        "question": "What does Section 302 of IPC deal with?",
+        "answer": "Section 302 deals with punishment for murder, including death or life imprisonment."
+    },
+    {
+        "question": "What is Section 420 IPC?",
+        "answer": "Section 420 deals with cheating and dishonestly inducing delivery of property."
+    },
+    {
+        "question": "What is the punishment for criminal breach of trust?",
+        "answer": "Punishment is imprisonment up to 3 years, or fine, or both under Section 406."
+    },
+    {
+        "question": "What is the punishment for attempt to murder?",
+        "answer": "Punishment may extend up to 10 years imprisonment under Section 307."
+    },
+    {
+        "question": "What is defamation under IPC?",
+        "answer": "Defamation is harming a person's reputation and is punishable under Section 499 and 500."
+    },
+    {
+        "question": "What is wrongful restraint?",
+        "answer": "Wrongful restraint means illegally stopping a person from moving freely under Section 339."
+    },
+    {
+        "question": "What is criminal intimidation?",
+        "answer": "Criminal intimidation involves threatening someone to cause fear under Section 503."
+    },
+    {
+    "question": "What is IPC?",
+    "answer": "IPC stands for Indian Penal Code, which defines crimes and punishments in India."
+},
+{
+    "question": "What is culpable homicide?",
+    "answer": "Culpable homicide is causing death with intention or knowledge under Section 299."
+},
+{
+    "question": "What is assault under IPC?",
+    "answer": "Assault is an act causing fear of physical harm under Section 351."
+},
+{
+    "question": "What is kidnapping?",
+    "answer": "Kidnapping involves taking a person away unlawfully under Sections 359 to 361."
+},
+{
+    "question": "What is house trespass?",
+    "answer": "House trespass is unlawful entry into a building used as a dwelling."
+}
+
+]

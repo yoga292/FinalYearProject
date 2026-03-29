@@ -1,0 +1,102 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - hey there
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - see you
+    - talk to you later
+    - bye bye
+    - have a good day
+
+- intent: affirm
+  examples: |
+    - yes
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+    - yeah
+    - yep
+
+- intent: deny
+  examples: |
+    - no
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    - nope
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+    - who are you?
+
+- intent: ask_criminal_law
+  examples: |
+    - what is criminal law
+    - tell me about criminal law
+    - explain criminal law
+    - criminal law information
+    - what are criminal offenses
+    - tell me about theft
+    - what is murder under law
+
+- intent: ask_family_law
+  examples: |
+    - what is family law
+    - tell me about family law
+    - explain family law
+    - divorce information
+    - child custody rules
+    - adoption process
+    - marriage laws
+
+- intent: ask_ipc_section
+  examples: |
+    - what is section 420
+    - tell me about IPC 420
+    - section 420 IPC
+    - what is section 302
+    - explain IPC section 498A
+    - what does section 375 mean
+
+- intent: ask_definition
+  examples: |
+    - what does bail mean
+    - define bail
+    - what is FIR
+    - meaning of cognizable offense
+    - what is anticipatory bail
+    - define habeas corpus
+    - what does CrPC mean
+
+- intent: ask_question
+  examples: |
+    - I have a question
+    - can you help me
+    - I need information
+    - I want to know something
+    - tell me about
+    - explain this to me
+    - I have a legal query
+    - I need legal help
+    - can you answer this
+    - help me understand

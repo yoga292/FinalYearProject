@@ -1,0 +1,55 @@
+[
+    {
+        "question": "What is the procedure for filing an FIR?",
+        "answer": "An FIR can be filed at the police station having jurisdiction over the area where the offense occurred."
+    },
+    {
+        "question": "How do police record statements under CrPC?",
+        "answer": "Police record statements of witnesses and victims under Sections 161 and 162 of the CrPC."
+    },
+    {
+        "question": "What are the powers of a Magistrate under CrPC?",
+        "answer": "A Magistrate can conduct inquiries, issue warrants, and pass judicial orders in criminal cases."
+    },
+    {
+        "question": "What is the procedure for bail under CrPC?",
+        "answer": "Bail is granted based on the nature of the offense under Sections 436 to 450 of the CrPC."
+    },
+    {
+        "question": "How is a criminal trial conducted?",
+        "answer": "A criminal trial includes charge framing, evidence, witness examination, and judgment."
+    },
+    {
+        "question": "What is cognizable offense?",
+        "answer": "A cognizable offense is one where police can arrest without a warrant."
+    },
+    {
+        "question": "What is non-cognizable offense?",
+        "answer": "A non-cognizable offense is one where police need court permission to arrest."
+    },
+    {
+        "question": "What is remand?",
+        "answer": "Remand is the detention of an accused by court order during investigation."
+    },
+    {
+    "question": "What is FIR under CrPC?",
+    "answer": "FIR is the first information recorded by police about a cognizable offense."
+},
+{
+    "question": "What is charge sheet?",
+    "answer": "A charge sheet is a police report submitted to the court after investigation."
+},
+{
+    "question": "What is anticipatory bail?",
+    "answer": "Anticipatory bail is pre-arrest bail granted under Section 438 of CrPC."
+},
+{
+    "question": "What is summons under CrPC?",
+    "answer": "A summons is a legal document ordering a person to appear before court."
+},
+{
+    "question": "What is warrant under CrPC?",
+    "answer": "A warrant is a written order authorizing police to arrest a person."
+}
+
+]
